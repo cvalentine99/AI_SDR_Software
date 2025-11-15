@@ -1,0 +1,153 @@
+# Frequency Band Definitions
+# All frequencies in Hz
+
+bands:
+  "AM Broadcast":
+    min: 530000
+    max: 1700000
+    description: "Medium Wave AM Radio"
+
+  "Shortwave":
+    min: 3000000
+    max: 30000000
+    description: "HF Shortwave Bands"
+
+  "FM Broadcast":
+    min: 88000000
+    max: 108000000
+    description: "VHF FM Radio"
+
+  "Air Band":
+    min: 108000000
+    max: 137000000
+    description: "Civilian Aircraft Communications"
+
+  "VHF Marine":
+    min: 156000000
+    max: 162000000
+    description: "Marine VHF Radio"
+
+  "Weather Radio":
+    min: 162400000
+    max: 162550000
+    description: "NOAA Weather Radio"
+
+  "FRS/GMRS":
+    min: 462000000
+    max: 467000000
+    description: "Family Radio Service / GMRS"
+
+  "GSM 850 Uplink":
+    min: 824000000
+    max: 849000000
+    description: "GSM 850 Mobile Transmit"
+
+  "GSM 850 Downlink":
+    min: 869000000
+    max: 894000000
+    description: "GSM 850 Base Station Transmit"
+
+  "GSM 900 Uplink":
+    min: 880000000
+    max: 915000000
+    description: "GSM 900 Mobile Transmit"
+
+  "GSM 900 Downlink":
+    min: 925000000
+    max: 960000000
+    description: "GSM 900 Base Station Transmit"
+
+  "ADS-B":
+    min: 1087000000
+    max: 1093000000
+    description: "Aircraft Automatic Dependent Surveillance"
+
+  "GPS L1":
+    min: 1574000000
+    max: 1576000000
+    description: "GPS L1 C/A Code"
+
+  "GPS L2":
+    min: 1227000000
+    max: 1228000000
+    description: "GPS L2 Code"
+
+  "GLONASS L1":
+    min: 1598000000
+    max: 1606000000
+    description: "GLONASS L1 Band"
+
+  "Iridium":
+    min: 1616000000
+    max: 1626500000
+    description: "Iridium Satellite Phones"
+
+  "GSM 1800 Uplink":
+    min: 1710000000
+    max: 1785000000
+    description: "GSM 1800/DCS Mobile Transmit"
+
+  "GSM 1800 Downlink":
+    min: 1805000000
+    max: 1880000000
+    description: "GSM 1800/DCS Base Station Transmit"
+
+  "3G UMTS Uplink":
+    min: 1920000000
+    max: 1980000000
+    description: "UMTS/3G Mobile Transmit"
+
+  "3G UMTS Downlink":
+    min: 2110000000
+    max: 2170000000
+    description: "UMTS/3G Base Station Transmit"
+
+  "4G LTE Band 700":
+    min: 699000000
+    max: 803000000
+    description: "LTE Band 12/13/14/17"
+
+  "4G LTE Band 1900":
+    min: 1850000000
+    max: 1995000000
+    description: "LTE Band 2/25"
+
+  "4G LTE Band 2100":
+    min: 2110000000
+    max: 2200000000
+    description: "LTE Band 1/66"
+
+  "Wi-Fi 2.4 GHz":
+    min: 2400000000
+    max: 2485000000
+    description: "802.11 b/g/n 2.4 GHz"
+
+  "Bluetooth":
+    min: 2400000000
+    max: 2485000000
+    description: "Bluetooth 2.4 GHz ISM"
+
+  "ISM 2.4 GHz":
+    min: 2400000000
+    max: 2500000000
+    description: "Industrial, Scientific, Medical Band"
+
+  "5G NR n78":
+    min: 3300000000
+    max: 3800000000
+    description: "5G NR Band n78 (C-Band)"
+
+  "Wi-Fi 5 GHz":
+    min: 5150000000
+    max: 5875000000
+    description: "802.11 a/n/ac/ax 5 GHz"
+
+  "5G NR n77":
+    min: 3300000000
+    max: 4200000000
+    description: "5G NR Band n77"
+
+  "5G NR n79":
+    min: 4400000000
+    max: 5000000000
+    description: "5G NR Band n79"

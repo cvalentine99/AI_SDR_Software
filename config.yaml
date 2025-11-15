@@ -1,0 +1,46 @@
+# Multi-SDR Spectrum Analyzer Configuration
+
+# Default hardware backend
+# Options: "RTL-SDR", "UHD"
+default_backend: "UHD"
+
+# RTL-SDR Configuration
+rtlsdr:
+  device_index: 0
+  default_gain: 40
+  default_sample_rate: 2400000  # 2.4 MHz
+
+# USRP/UHD Configuration
+uhd:
+  device_addr: ""  # Empty = auto-detect. Or specify like "serial=ABC123"
+  channel: 0
+  default_gain: 40
+  default_sample_rate: 2400000  # 2.4 MHz
+  use_gpsdo: true  # Use GPSDO if available
+
+# Sweep Configuration
+sweep:
+  default_start_freq: 88000000   # 88 MHz (FM broadcast start)
+  default_stop_freq: 108000000   # 108 MHz (FM broadcast end)
+  fft_size: 2048
+  dwell_time: 0.1  # seconds per step
+
+# Processing Configuration
+processing:
+  window_type: "hann"  # Options: hann, hamming, blackman, flat_top
+  peak_prominence: 10.0  # dB
+  min_snr: 6.0  # dB
+  num_averages: 1  # FFT averaging (1 = no averaging)
+
+# Display Configuration
+display:
+  waterfall_height: 400  # rows
+  waterfall_colormap: "viridis"  # Options: viridis, plasma, inferno, magma
+  spectrum_line_color: "yellow"
+  spectrum_line_width: 1
+
+# Logging Configuration
+logging:
+  auto_log: false
+  log_directory: "logs"
+  log_format: "detections_%Y%m%d_%H%M%S.csv"
